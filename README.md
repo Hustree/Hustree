@@ -7,4 +7,4 @@ Some code you can read here:
 - [e2e-payload-encryption-starter](https://github.com/Hustree/e2e-payload-encryption-starter): encrypted requests and responses with Quarkus and React
 - [pdf-esign-starter](https://github.com/Hustree/pdf-esign-starter): placing a signature on a PDF, from browser to server
 
-My work, writing and contact details are at [joshua-bascos.vercel.app](https://joshua-bascos.vercel.app/).
+My client work, writing and contact details are at [joshua-bascos.vercel.app](https://joshua-bascos.vercel.app/).
