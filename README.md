@@ -39,7 +39,6 @@ Certified System Developer with **8+ years** building robust software across pri
 
 | Project | What it is | Stack | Links |
 | --- | --- | --- | --- |
-| **LoanFlow Pro** | End-to-end loan application MVP with a WebAuthn passkey proof of concept (server side mocked) and i18n | React 19 · Vite · RTK · MSW | [Code](https://github.com/Hustree/loanflow-pro) |
 | **Audit Trail** | System-wide audit log captured at the ORM boundary, with field-level diffs and one-click restore | .NET 9 · EF Core · Angular | [Code](https://github.com/Hustree/audit-trail) |
 | **E2E Payload Encryption** | End-to-end encrypted request/response payloads that survive TLS termination, proxies, and CDN logs | Quarkus · React | [Code](https://github.com/Hustree/e2e-payload-encryption-starter) |
 | **PDF e-Sign Starter** | Reference PDF e-signature flow, frontend to backend | Quarkus · React · TS | [Code](https://github.com/Hustree/pdf-esign-starter) |
