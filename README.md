@@ -1,4 +1,4 @@
-I'm a full-stack developer in Baguio City, Philippines. I build fintech and government systems.
+Senior full-stack developer in GovTech, FinTech and EdTech. Being a husband and a dad shapes how I think about responsibility, the long term, and quality.
 
 Some code you can read here:
 
